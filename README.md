@@ -123,6 +123,7 @@ Practice consistently → Improve problem-solving → Build strong DSA fundament
 | [3871-count-commas-in-range-ii](https://github.com/devanshurawal/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/devanshurawal/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/devanshurawal/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/devanshurawal/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -306,6 +307,7 @@ Practice consistently → Improve problem-solving → Build strong DSA fundament
 | [3561-resulting-string-after-adjacent-removals](https://github.com/devanshurawal/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/devanshurawal/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/devanshurawal/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/devanshurawal/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -453,6 +455,7 @@ Practice consistently → Improve problem-solving → Build strong DSA fundament
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/devanshurawal/LeetCode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/devanshurawal/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/devanshurawal/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/devanshurawal/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/devanshurawal/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/devanshurawal/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
