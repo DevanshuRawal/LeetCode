@@ -361,6 +361,7 @@ Practice consistently → Improve problem-solving → Build strong DSA fundament
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/devanshurawal/LeetCode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/devanshurawal/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/devanshurawal/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/devanshurawal/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/devanshurawal/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -869,6 +870,7 @@ Practice consistently → Improve problem-solving → Build strong DSA fundament
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/devanshurawal/LeetCode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/devanshurawal/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 ## Memoization
 |  |
